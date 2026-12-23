@@ -1,53 +1,46 @@
-<p align="center">
-  <img src="./assets/level-2026.svg" width="100%" alt="Pixel-art level: Abdelrahman Haridy jumps on skill blocks for C++, PHP, Laravel, React Native, MySQL, Redis and Docker, then hits the Milango block and powers up to Full Stack Engineer" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdelrahman-haridy-8783a3253/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:a.haridy.work01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://codeforces.com/profile/A_Haridy"><img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="https://youtube.com/playlist?list=PL0M2AmV3wEPz8OXcKFyU1WfZj3C-rrhex&si=kA7jFtmyXTa4l1Jy"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://drive.google.com/file/d/1AGLEyuDnXlkBo6ePdGMjBc9sMkobnTYQ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-</p>
-
-## 👋 About Me
-
-<img src="./assets/about.svg" width="100%" alt="Abdelrahman Haridy, Full Stack Software Engineer at Milango. B.Sc. Computer Science, Benha National University. 1,000+ problems solved, 1,000+ students mentored, 29+ enterprise clients" />
-
-## 💼 Experience
-
-<img src="./assets/career.svg" width="100%" alt="Career path: ICPC BNU founder 2022, VuKids Academy instructor 2024, e-finance intern 2025, Milango backend intern 2025, Milango full stack engineer 2026 to present" />
-
-<details>
-<summary><b>Read the details</b></summary>
-
-- **Full Stack Software Engineer · Milango** (Jul 2026 – present) — Sole engineer building ElAbd Marketplace end to end: containerised backend, React Native app, production deploy.
-- **Backend Engineer Intern · Milango** (Sep 2025 – Jan 2026) — Multi-tenant SaaS for 29+ enterprise clients (El Gouna, SODIC, Mountain View). Cut Filament form overhead by 40% by removing 25+ reactive calls; client-side caching for searchable selects.
-- **Software Engineer Intern · e-finance** (Jul – Aug 2025) — Government payment systems: SOLID, design patterns, layered backend.
-- **Instructor & Problem Setter · VuKids Academy** (2024 – 2026) — 50+ competitive programming problems, weekly C++ sessions.
-- **Founder & Lead Instructor · ICPC BNU Community** (Dec 2022 – Jul 2026) — First ICPC community at BNU, 1,000+ students mentored, 20-hour C++ course on YouTube.
-
-</details>
-
-## 🎒 Inventory
-
-<img src="./assets/inventory.svg" width="100%" alt="Skills. Languages: C++, PHP, JavaScript, SQL, HTML5, CSS. Backend: Laravel, Filament, REST APIs, JWT, Queues, WebSockets. Mobile and web: React Native, Expo, React. Databases: MySQL, Redis. DevOps and tools: Docker, Nginx, AWS S3, Firebase, Git, Linux, Postman, Jira. Main stack: Laravel, React Native, MySQL, Redis, Docker" />
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://apps.apple.com/eg/app/el-abd-marketplace/id6793903626"><img src="./assets/project-elabd.svg" width="49%" alt="ElAbd Marketplace: solo-built real-estate marketplace. Opens the App Store page" /></a>
-  <a href="https://linktr.ee/kampiapp"><img src="./assets/project-kampi.svg" width="49%" alt="Kampi: campus food-ordering platform. Opens linktr.ee/kampiapp" /></a>
-</p>
-
-## 🏆 Achievements Unlocked
-
-<img src="./assets/achievements.svg" width="100%" alt="ECPC 2024 Finalist, ECPC 2024 Judge, founded ICPC BNU Community, 20-hour C++ course on YouTube, 1,000+ problems solved" />
-
-## 🐍 Contributions
-
+<!--
+  Pictures are generated: python3 tools/build.py
+  Keep the wide sources first in the top picture. When a visitor pins GitHub to dark or light, GitHub
+  switches on every source for that theme and the first one wins, so phone-first would show the tall
+  picture on laptops.
+-->
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelrahmanharidyy/abdelrahmanharidyy/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdelrahmanharidyy/abdelrahmanharidyy/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/abdelrahmanharidyy/abdelrahmanharidyy/output/github-contribution-grid-snake.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/layers-night.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./assets/layers-day.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/layers-phone-night.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/layers-phone-day.svg">
+  <img src="./assets/layers-day.svg" width="100%" alt="Abdelrahman Haridy, full-stack engineer at Milango, Cairo. Works on my machine. Also works in production. Two apps live on the App Store and Google Play. The picture is a phone taken apart into its layers.">
 </picture>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdelrahman-haridy-8783a3253/"><b>LinkedIn</b></a> ·
+  <a href="mailto:a.haridy.work01@gmail.com"><b>Email</b></a> ·
+  <a href="https://drive.google.com/file/d/1AGLEyuDnXlkBo6ePdGMjBc9sMkobnTYQ/view?usp=sharing"><b>Resume</b></a> ·
+  <a href="https://codeforces.com/profile/A_Haridy"><b>Codeforces</b></a> ·
+  <a href="https://youtube.com/playlist?list=PL0M2AmV3wEPz8OXcKFyU1WfZj3C-rrhex&si=kA7jFtmyXTa4l1Jy"><b>C++ course</b></a>
+</p>
+
+## Live apps
+
+<p align="center">
+  <a href="https://apps.apple.com/eg/app/el-abd-marketplace/id6793903626"><img src="./assets/elabd.svg" width="400" alt="ElAbd Marketplace: homes to buy, sell and rent in a North Coast resort. About a month from start to App Store, with card payments, push, Arabic and English."></a>
+  <a href="https://linktr.ee/kampiapp"><img src="./assets/kampi.svg" width="400" alt="Kampi: order food on campus, then pick it up when it's ready. AI checks the IDs and reads payment screenshots. I work on the backend: wallet, orders and live status."></a>
+  <a href="https://apps.apple.com/eg/app/el-abd-marketplace/id6793903626"><picture><source media="(max-width: 600px)" srcset="./assets/elabd-appstore-phone.svg"><source media="(max-width: 1240px)" srcset="./assets/elabd-appstore-mid.svg"><img src="./assets/elabd-appstore.svg" alt="ElAbd on the App Store"></picture></a>
+  <a href="https://play.google.com/store/apps/details?id=app.milango.elabdmarketplace"><picture><source media="(max-width: 600px)" srcset="./assets/elabd-play-phone.svg"><source media="(max-width: 1240px)" srcset="./assets/elabd-play-mid.svg"><img src="./assets/elabd-play.svg" alt="ElAbd on Google Play"></picture></a>
+  <a href="https://apps.apple.com/eg/app/kampi-student-eats/id6755939716"><picture><source media="(max-width: 600px)" srcset="./assets/kampi-appstore-phone.svg"><source media="(max-width: 1240px)" srcset="./assets/kampi-appstore-mid.svg"><img src="./assets/kampi-appstore.svg" alt="Kampi on the App Store"></picture></a>
+  <a href="https://play.google.com/store/apps/details?id=com.kampi.kmapimobile"><picture><source media="(max-width: 600px)" srcset="./assets/kampi-play-phone.svg"><source media="(max-width: 1240px)" srcset="./assets/kampi-play-mid.svg"><img src="./assets/kampi-play.svg" alt="Kampi on Google Play"></picture></a>
+</p>
+
+## Experience
+
+<picture><source media="(max-width: 600px)" srcset="./assets/gitlog-phone.svg"><img src="./assets/gitlog.svg" width="100%" alt="Experience as a git log. July 2026 to now: full-stack engineer at Milango, building ElAbd Marketplace end to end. September 2025 to January 2026: backend intern at Milango, cut form overhead by 40% on a platform for 29+ enterprise clients. July to August 2025: software engineer intern at e-finance, government payment systems. 2024 to 2026: instructor at VuKids Academy, 50+ contest problems. 2024: ECPC finalist and judge, 450+ solutions checked. December 2022 to July 2026: founder of the ICPC BNU community, 1,000+ students and a 20-hour C++ course on YouTube. B.Sc. Computer Science, Benha National University."></picture>
+
+## Skills
+
+<picture><source media="(max-width: 600px)" srcset="./assets/imports-phone.svg"><img src="./assets/imports.svg" width="100%" alt="Skills as import lines. Main stack: React Native, Laravel, MySQL, Redis, Docker. Also in the toolbox: React, Expo, JavaScript, PHP, Filament, queues, WebSockets, Nginx, Linux, S3, Firebase, Git. From contests: C++, 1,000+ problems solved."></picture>
+
+<p align="center">
+  Almost all of my commits are in private repos. The public ones include <a href="https://github.com/abdelrahmanharidyy/Rat-and-Cheese-Pathfinding">a rat looking for cheese</a>.
+</p>
