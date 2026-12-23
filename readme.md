@@ -40,7 +40,3 @@
 ## Skills
 
 <picture><source media="(max-width: 600px)" srcset="./assets/imports-phone.svg"><img src="./assets/imports.svg" width="100%" alt="Skills as import lines. Main stack: React Native, Laravel, MySQL, Redis, Docker. Also in the toolbox: React, Expo, JavaScript, PHP, Filament, queues, WebSockets, Nginx, Linux, S3, Firebase, Git. From contests: C++, 1,000+ problems solved."></picture>
-
-<p align="center">
-  Almost all of my commits are in private repos. The public ones include <a href="https://github.com/abdelrahmanharidyy/Rat-and-Cheese-Pathfinding">a rat looking for cheese</a>.
-</p>
